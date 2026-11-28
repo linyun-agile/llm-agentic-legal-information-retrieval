@@ -1,0 +1,41 @@
+query_id,predicted_citations
+test_001,Art. 9 Abs. 1 UWG;Art. 65 URG;Art. 261 Abs. 1 ZPO
+test_002,Art. 59 Abs. 1 SVG;Art. 83 Abs. 1 SVG;Art. 83 Abs. 2 SVG
+test_003,Art. 267a Abs. 1 OR;Art. 267a Abs. 2 OR;Art. 267a Abs. 3 OR
+test_004,Art. 166 Abs. 2 SchKG;Art. 166 Abs. 1 SchKG;Art. 188 Abs. 1 SchKG
+test_005,Art. 135 Abs. 1 SchKG;Art. 875 ZGB;Art. 853 ZGB
+test_006,Art. 5 Abs. 1 PrHG;Art. 4 Abs. 1 PrHG;Art. 5 Abs. 2 PrHG
+test_007,Art. 19 KLV;Art. 9 Abs. 1 BetmSV;Art. 8 810.211
+test_008,Art. 67 IPRG;Art. 71 Abs. 1 IPRG;Art. 66 IPRG
+test_009,Art. 175 IPRG;Art. 1 Abs. 1 IPRG;Art. 29 Abs. 1 IPRG
+test_010,Art. 398 Abs. 1 StPO;Art. 398 Abs. 2 StPO;Art. 398 Abs. 3 StPO
+test_011,Art. 38 Abs. 1 OR;Art. 39 Abs. 1 OR;Art. 38 Abs. 2 OR
+test_012,Art. 400 Abs. 1 OR;Art. 400 Abs. 2 OR;Art. 880 OR
+test_013,Art. 1a Abs. 1 AVEG;Art. 2 AVEG;Art. 8 Abs. 4 EntsG
+test_014,Art. 6 Abs. 2 UVG;Art. 4 ATSG;Art. 6 Abs. 1 UVG
+test_015,Art. 21 Abs. 1 BüG;Art. 21 Abs. 2 BüG;Art. 23 Abs. 1 FMedG
+test_016,Art. 6 Abs. 3 LGBV;Art. 3 Abs. 3 StHG;Art. 6 Abs. 1 LGBV
+test_017,Art. 271a Abs. 1 OR;Art. 9 Abs. 1 VMWG;Art. 266n OR
+test_018,Art. 22 IRSG;Art. 35 Abs. 2 VwVG;Art. 32 Abs. 3 WPEV
+test_019,Art. 472 Abs. 1 ZGB;Art. 114 ZGB;Art. 315b Abs. 1 ZGB
+test_020,Art. 837 Abs. 1 ZGB;Art. 839 Abs. 5 ZGB;Art. 837 Abs. 2 ZGB
+test_021,Art. 398 Abs. 3 OR;Art. 399 Abs. 2 OR;Art. 439 OR
+test_022,Art. 10 IPRG;Art. 46 IPRG;Art. 85 Abs. 1 IPRG
+test_023,Art. 52 Abs. 1 AHVG;Art. 52 Abs. 4 AHVG;Art. 61 Abs. 2 AHVG
+test_024,Art. 192 ZGB;Art. 124b Abs. 2 ZGB;Art. 217 Abs. 2 ZGB
+test_025,Art. 51 IPRG;Art. 58 Abs. 1 IPRG;Art. 65 Abs. 2 IPRG
+test_026,Art. 271a Abs. 1 OR;Art. 286a Abs. 1 ZGB;Art. 61a Abs. 3 KVG
+test_027,Art. 298b Abs. 4 ZGB;Art. 298 Abs. 2ter ZGB;Art. 298b Abs. 3bis ZGB
+test_028,Art. 58 Abs. 1 OR;Art. 58 Abs. 2 OR;Art. 258 Abs. 3 OR
+test_029,Art. 449 Abs. 1 ZGB;Art. 314b Abs. 1 ZGB;Art. 449c Abs. 1 ZGB
+test_030,Art. 176 Abs. 1 ZGB;Art. 121 Abs. 2 ZGB;Art. 121 Abs. 3 ZGB
+test_031,Art. 125 Abs. 1 ZGB;Art. 125 Abs. 2 ZGB;Art. 125 Abs. 3 ZGB
+test_032,Art. 225 Abs. 5 StPO;Art. 238 Abs. 1 StPO;Art. 226 Abs. 4 StPO
+test_033,Art. 77 Abs. 3 UVG;Art. 77 Abs. 1 UVG;Art. 9 Abs. 1 UVG
+test_034,Art. 839 Abs. 1 ZGB;Art. 839 Abs. 5 ZGB;Art. 839 Abs. 4 ZGB
+test_035,Art. 263 ZPO;Art. 89 IPRG;Art. 153 IPRG
+test_036,Art. 255 Abs. 1 StPO;Art. 197 Abs. 1 StPO;Art. 101 Abs. 1 StPO
+test_037,Art. 26a Abs. 1 UWG;Art. 46 Abs. 1 MSchG;Art. 45 Abs. 1 MSchG
+test_038,Art. 117 Abs. 3 MStP;Art. 101 Abs. 1 EpV;Art. 53 Abs. 1 MStG
+test_039,Art. 1 Abs. 1 367.1;Art. 14 Abs. 2 FINIG;Art. 22 Abs. 3 367.1
+test_040,Art. 176 Abs. 1 ZGB;Art. 176 Abs. 2 ZGB;Art. 176 Abs. 3 ZGB

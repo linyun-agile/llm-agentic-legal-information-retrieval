@@ -1,0 +1,1202 @@
+[
+  {
+    "split": "val",
+    "query_id": "val_001",
+    "explicit_citations": [
+      "Art. 221 Abs. 1 lit. b StPO"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "StPO": 1.0
+    },
+    "top_legal_nouns": [
+      "wiederholungsgefahr",
+      "darf",
+      "verhaltnismassigkeitsprinzip",
+      "freilass",
+      "strafantrag",
+      "hochstdau",
+      "diebstahl",
+      "untersuchungshandl",
+      "untersuchungshaft",
+      "einklang",
+      "wesentlich",
+      "beschuldigt"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_002",
+    "explicit_citations": [
+      "Art. 17 IVG"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "IVG": 1.0
+    },
+    "top_legal_nouns": [
+      "schimmelpilz",
+      "spater",
+      "immuntherapi",
+      "poll",
+      "arbeitsumfeld",
+      "attest",
+      "verschlechter",
+      "staub",
+      "symptom",
+      "facharzt",
+      "arbeitsfahig",
+      "exposi"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_003",
+    "explicit_citations": [
+      "Art. 221 Abs. 1 StPO"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "StPO": 1.0
+    },
+    "top_legal_nouns": [
+      "beweismateri",
+      "unschuldsvermut",
+      "lieferwagen",
+      "polizeibeamt",
+      "zeugenaussag",
+      "mittat",
+      "einbruch",
+      "wiederholungsgefahr",
+      "nachbild",
+      "flus",
+      "vorstraf",
+      "wegfahr"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_004",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 1.0
+    },
+    "top_legal_nouns": [
+      "testa",
+      "thun",
+      "halbgeschwist",
+      "verfugungsfahig",
+      "abfass",
+      "alpe",
+      "formvorschrift",
+      "lawin",
+      "vermachtnisnehm",
+      "nachlas",
+      "lebenspartneri",
+      "sprachkenntniss"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_005",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "sachverhaltsabklar",
+      "besuchsrecht",
+      "beweismas",
+      "schulferi",
+      "vorwurf",
+      "wochen",
+      "offizi",
+      "kindeswohl",
+      "gutachten",
+      "schlussfolger",
+      "zivilgericht",
+      "ubernacht"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_006",
+    "explicit_citations": [
+      "Art. 364 Abs. 1 OR",
+      "Art. 248 Abs. 1 OR",
+      "Art. 41 OR"
+    ],
+    "matched_citation_docs": 7,
+    "law_codes": {
+      "OR": 1.0
+    },
+    "top_legal_nouns": [
+      "installateur",
+      "technikraum",
+      "sichtpruf",
+      "berufswerkzeug",
+      "mannloch",
+      "schuldverhaltni",
+      "heizungsanlag",
+      "flamm",
+      "leer",
+      "absaug",
+      "nachmittag",
+      "brenn"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_007",
+    "explicit_citations": [
+      "Art. 934 ZGB",
+      "Art. 936 ZGB"
+    ],
+    "matched_citation_docs": 5,
+    "law_codes": {
+      "ZGB": 1.0
+    },
+    "top_legal_nouns": [
+      "zeugenaussag",
+      "york",
+      "kauferi",
+      "trad",
+      "fotokopi",
+      "erbengemein",
+      "lebend",
+      "kaufvertrag",
+      "glauben",
+      "fahrlassig",
+      "echt",
+      "schenk"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_008",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "stiftungsvermogen",
+      "stundensatz",
+      "personaladministr",
+      "ruckweisungsentscheid",
+      "vorwurf",
+      "weitervergab",
+      "amtsfuhr",
+      "schliesst",
+      "spac",
+      "lancier",
+      "anklageschrift",
+      "ehefrau"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_009",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "unterhaltszahl",
+      "vollstreckungsbehord",
+      "verwertungserlo",
+      "ferienwohn",
+      "erwerbseinkommen",
+      "strafvollzug",
+      "lebensjahr",
+      "rentenanspruch",
+      "unterhaltsbeitrag",
+      "kapitalabfind",
+      "miteigentum",
+      "elternteil"
+    ]
+  },
+  {
+    "split": "val",
+    "query_id": "val_010",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "haftet",
+      "klausel",
+      "geschaftsbeding",
+      "fahrlassig",
+      "vollmacht",
+      "kontoinhab",
+      "androh",
+      "befugni",
+      "beanstand",
+      "uberweis",
+      "konto",
+      "vermogensverwalt"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_001",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "UWG": 0.7,
+      "URG": 0.7
+    },
+    "top_legal_nouns": [
+      "rechtsinhaberinn",
+      "vier",
+      "quellcod",
+      "glaubhaftmach",
+      "comput",
+      "vervielfaltig",
+      "verhaltnismassig",
+      "gesuchstellerinn",
+      "offenleg",
+      "datentrag",
+      "beschlagnahm",
+      "dringlich"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_002",
+    "explicit_citations": [
+      "Art. 83 SVG",
+      "Art. 59 Abs. 1 SVG",
+      "Art. 83 SVG",
+      "Art. 59 Abs. 1 SVG"
+    ],
+    "matched_citation_docs": 6,
+    "law_codes": {
+      "SVG": 1.0,
+      "IVG": 0.7
+    },
+    "top_legal_nouns": [
+      "fahrradfahr",
+      "kantonsstrass",
+      "fortkommen",
+      "selbstverschuld",
+      "schadenersatzklag",
+      "erwerbsunfahig",
+      "fahrtricht",
+      "erwerbsausfall",
+      "gutachten",
+      "rechtsbegehr",
+      "fahrzeughalt",
+      "lieferwag"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_003",
+    "explicit_citations": [
+      "Art. 267a OR"
+    ],
+    "matched_citation_docs": 3,
+    "law_codes": {
+      "KKG": 1.0,
+      "OR": 1.0
+    },
+    "top_legal_nouns": [
+      "schulderlas",
+      "behaupt",
+      "leas",
+      "solidarschuldn",
+      "nachd",
+      "abnutz",
+      "leasingvertrag",
+      "schreib",
+      "konsumkreditgesetz",
+      "findet",
+      "mietvertrag",
+      "ruckgab"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_004",
+    "explicit_citations": [
+      "Art. 166 Abs. 2 SchKG",
+      "Art. 166 Abs. 2 SchKG"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "SchKG": 1.0
+    },
+    "top_legal_nouns": [
+      "konkursbegehren",
+      "rechtsoffnungsbegehr",
+      "fristenstillstand",
+      "verwirkungsfrist",
+      "konkursbegehr",
+      "betreibungsregisterauszug",
+      "delta",
+      "zahlungsfahig",
+      "glaubigeri",
+      "dispositiv",
+      "stillstand",
+      "schuldneri"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_005",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "SchKG": 0.7,
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "verwalteri",
+      "inhaberschuldbrief",
+      "nova",
+      "grundpfandverwert",
+      "falligkeitsdatum",
+      "rechtsoffn",
+      "eintreib",
+      "schuldbrief",
+      "einred",
+      "rechtsvorschlag",
+      "konto",
+      "verschieden"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_006",
+    "explicit_citations": [
+      "Art. 5 PrHG",
+      "Art. 4 PrHG",
+      "Art. 5 PrHG"
+    ],
+    "matched_citation_docs": 4,
+    "law_codes": {
+      "PrHG": 1.0
+    },
+    "top_legal_nouns": [
+      "reparaturkost",
+      "verschleis",
+      "polym",
+      "belag",
+      "lebensdau",
+      "produktehaftpflicht",
+      "beweislast",
+      "baugrupp",
+      "gutachten",
+      "fahrzeughalt",
+      "genugtu",
+      "ausfall"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_007",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "hornhaut",
+      "vertrauensverlust",
+      "nachbehandl",
+      "erstbehandl",
+      "implantat",
+      "werkvertrag",
+      "facharzt",
+      "erstatt",
+      "kunst",
+      "einsetz",
+      "honorar",
+      "patienti"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_008",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "IPRG": 0.7
+    },
+    "top_legal_nouns": [
+      "amtsgericht",
+      "zuvor",
+      "familienwohn",
+      "wegzug",
+      "lugano",
+      "unterhaltsmassnahm",
+      "deutschland",
+      "kindesentfuhr",
+      "gerichtsbehord",
+      "vater",
+      "vorschuss",
+      "sorg"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_009",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "IPRG": 0.7
+    },
+    "top_legal_nouns": [
+      "lett",
+      "apostill",
+      "spani",
+      "kontoauszug",
+      "nachlassbehord",
+      "kanada",
+      "nachlass",
+      "ordr",
+      "verstorben",
+      "administr",
+      "auskunftserteil",
+      "vater"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_010",
+    "explicit_citations": [
+      "Art. 398 StPO"
+    ],
+    "matched_citation_docs": 5,
+    "law_codes": {
+      "StPO": 1.0
+    },
+    "top_legal_nouns": [
+      "landstrass",
+      "handschuh",
+      "mittat",
+      "einbruch",
+      "porti",
+      "raub",
+      "biolog",
+      "zimm",
+      "seri",
+      "diebstahl",
+      "wurdig",
+      "mitt"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_011",
+    "explicit_citations": [
+      "Art. 38 und 39 OR"
+    ],
+    "matched_citation_docs": 5,
+    "law_codes": {
+      "IPRG": 1.0,
+      "OR": 1.0,
+      "SchKG": 0.7
+    },
+    "top_legal_nouns": [
+      "panama",
+      "manag",
+      "durchsetzbar",
+      "zustandigkeitsregel",
+      "aushandl",
+      "einzelperso",
+      "treuhand",
+      "grand",
+      "vermarkt",
+      "rechtsvorschlag",
+      "gerichtsstand",
+      "vorschuss"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_012",
+    "explicit_citations": [
+      "Art. 400 OR"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "OR": 1.0
+    },
+    "top_legal_nouns": [
+      "vorschusszahl",
+      "nova",
+      "optometrist",
+      "kontokorrent",
+      "schuldanerkenn",
+      "rechenschaftspflicht",
+      "abrechnung",
+      "beweislast",
+      "saldo",
+      "rechtsverhaltni",
+      "bestreit",
+      "gesamtbetrag"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_013",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "produktionsmitarbeit",
+      "anschlusserklar",
+      "einsatzvertrag",
+      "lebensmittelverarbeit",
+      "feiertagsentschadig",
+      "mittelland",
+      "arbeitgeberverband",
+      "arbeitnehmerorganis",
+      "mindestloh",
+      "monatsloh",
+      "bundeseben",
+      "rechtsprech"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_014",
+    "explicit_citations": [
+      "Art. 4 ATSG",
+      "Art. 6 Abs. 1 UVG",
+      "Art. 6 Abs. 2 UVG"
+    ],
+    "matched_citation_docs": 4,
+    "law_codes": {
+      "ATSG": 1.0,
+      "UVG": 1.0
+    },
+    "top_legal_nouns": [
+      "sprung",
+      "korperschadig",
+      "abteilungsleit",
+      "pathologi",
+      "unfallmeld",
+      "arztzeugni",
+      "sturz",
+      "schmerz",
+      "fragebog",
+      "antwort",
+      "leistungspflicht",
+      "freizeit"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_015",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "doppelburgeri",
+      "bankkont",
+      "scheidungsverfahr",
+      "rechenschaftspflicht",
+      "gutertrenn",
+      "gegenwert",
+      "ehefrau",
+      "auseinandersetz",
+      "eheman",
+      "banknot",
+      "guterstand",
+      "rechtsverhaltni"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_016",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "backerei",
+      "arbeitslosenentschadig",
+      "zwischenabschlus",
+      "unterhaltsbeitrag",
+      "erfolgsrechn",
+      "durchschnitt",
+      "gewinn",
+      "auslag",
+      "einkomm",
+      "ehegatt",
+      "umstand",
+      "erwerbstatig"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_017",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "bankauszug",
+      "nichtzahl",
+      "ausweisungsentscheid",
+      "abholfrist",
+      "kiosk",
+      "vermieteri",
+      "zahlungsaufforder",
+      "mietdau",
+      "mietverhaltniss",
+      "mietvertrag",
+      "rechtsmittelverfahr",
+      "zahlungsfrist"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_018",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "rechtshilfeersuchen",
+      "component",
+      "lizenzvertrag",
+      "quellcod",
+      "rechtsmittelfrist",
+      "verweigerungsrecht",
+      "zivilprozess",
+      "rechtshilfeersuch",
+      "geschaftsgeheimni",
+      "rechtsmittelbelehr",
+      "gehor",
+      "unterlass"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_019",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "marokko",
+      "darf",
+      "scheidungsverfahr",
+      "scheidungsurteil",
+      "scheidungsverfahren",
+      "ordr",
+      "ehepaar",
+      "rechtshangig",
+      "rechtsmittelverfahr",
+      "gerichtsbehord",
+      "heimatstaat",
+      "beklagt"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_020",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "materiallist",
+      "rohbau",
+      "bauhandwerkerpfandrecht",
+      "bauleit",
+      "werkvertrag",
+      "restbetrag",
+      "subunternehm",
+      "mehrarbeit",
+      "konventionalstraf",
+      "baus",
+      "meer",
+      "bestreit"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_021",
+    "explicit_citations": [
+      "Art. 398 Abs. 3 OR",
+      "Art. 399 Abs. 2 OR"
+    ],
+    "matched_citation_docs": 6,
+    "law_codes": {
+      "OR": 1.0
+    },
+    "top_legal_nouns": [
+      "substitu",
+      "substitut",
+      "uhrengehaus",
+      "spediteur",
+      "warenwert",
+      "speditionsunternehm",
+      "trad",
+      "unterauftrag",
+      "hilfsperso",
+      "weitertransport",
+      "fracht",
+      "frachtfuhr"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_022",
+    "explicit_citations": [
+      "Art. 46 IPRG",
+      "Art. 10 IPRG"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "IPRG": 1.0,
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "basar",
+      "scheidungsverfahr",
+      "kindesschutzmassnahm",
+      "scheidungsurteil",
+      "scheidungsverfahren",
+      "privatschul",
+      "ehefrau",
+      "eheman",
+      "strafanzeig",
+      "ehepaar",
+      "obhut",
+      "gerichtsbehord"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_023",
+    "explicit_citations": [
+      "Art. 52 Abs. 1 AHVG"
+    ],
+    "matched_citation_docs": 6,
+    "law_codes": {
+      "AHVG": 1.0
+    },
+    "top_legal_nouns": [
+      "lohnabrechn",
+      "beitragsverfug",
+      "zeugeneinvernahm",
+      "solidaritat",
+      "nichtbezahl",
+      "mitt",
+      "gehor",
+      "ablehn",
+      "schadenersatz",
+      "orga",
+      "losch",
+      "ausgleichskass"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_024",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "sachverhaltsabklar",
+      "beweismas",
+      "darf",
+      "glaubhaftmach",
+      "beweismassnahm",
+      "scheidungsverfahr",
+      "abtrenn",
+      "zeugeneinvernahm",
+      "uberzeug",
+      "auseinandersetz",
+      "erwerbsfahig",
+      "rechtsmittelinstanz"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_025",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "IPRG": 0.7
+    },
+    "top_legal_nouns": [
+      "scheidungsgericht",
+      "spani",
+      "nettoerlos",
+      "auto",
+      "darf",
+      "scheidungsklag",
+      "scheidungsverfahr",
+      "errungen",
+      "ehevertrag",
+      "verkehrsunfall",
+      "ehefrau",
+      "auseinandersetz"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_026",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "OR": 0.7
+    },
+    "top_legal_nouns": [
+      "flus",
+      "zahn",
+      "mietdau",
+      "guterrecht",
+      "ehevertrag",
+      "psychotherapi",
+      "ehepaar",
+      "obhut",
+      "unterhaltsbeitrag",
+      "mietzins",
+      "miteigentum",
+      "trenn"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_027",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "besuchsrecht",
+      "vorwurf",
+      "rechtsmittelbehord",
+      "darf",
+      "ruckubertrag",
+      "kindeswohl",
+      "obhut",
+      "gestutzt",
+      "vater",
+      "schlus",
+      "drittperso",
+      "licht"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_028",
+    "explicit_citations": [
+      "Art. 58 Abs. 1 OR"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "OR": 1.0
+    },
+    "top_legal_nouns": [
+      "schwest",
+      "eingangstur",
+      "gebaudeeigentumeri",
+      "schraub",
+      "korrosio",
+      "inspektionsbericht",
+      "scheib",
+      "rand",
+      "schlussel",
+      "fuss",
+      "nacht",
+      "kann"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_029",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "begleitbeistand",
+      "tablet",
+      "vertretung",
+      "verfahrenseroffn",
+      "vertretungsbeistand",
+      "bankkont",
+      "formalitat",
+      "unfahig",
+      "bedenk",
+      "gutachten",
+      "ortlich",
+      "nachricht"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_030",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "eheschutzverfahr",
+      "flus",
+      "existenzminimum",
+      "mietkost",
+      "betriebsleit",
+      "mietverhaltni",
+      "verbleib",
+      "uberschuss",
+      "unterhaltspflicht",
+      "ubergangsfrist",
+      "unterhaltsbeitrag",
+      "stichtag"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_031",
+    "explicit_citations": [
+      "Art. 125 ZGB"
+    ],
+    "matched_citation_docs": 3,
+    "law_codes": {
+      "ZGB": 1.0
+    },
+    "top_legal_nouns": [
+      "nettoloh",
+      "unterhaltspflichtig",
+      "einkommensentwickl",
+      "wirbelsaul",
+      "freizugigkeitsguthab",
+      "vollzeit",
+      "lebenshalt",
+      "berechnungsmethod",
+      "arbeitsfahig",
+      "monatsloh",
+      "arbeitslosenentschadig",
+      "phas"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_032",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "StPO": 0.7
+    },
+    "top_legal_nouns": [
+      "rechnungsbetrag",
+      "wiederholungsgefahr",
+      "fluchtgefahr",
+      "reisepass",
+      "konnt",
+      "ausweispapier",
+      "hausdurchsuch",
+      "paket",
+      "bind",
+      "erforderlich",
+      "nachricht",
+      "verhaltnismassig"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_033",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "UVG": 1.0
+    },
+    "top_legal_nouns": [
+      "sachverhaltsabklar",
+      "insuranc",
+      "auszubild",
+      "untersuchungspflicht",
+      "personalakt",
+      "eintrittsuntersuch",
+      "partikel",
+      "fruhjahr",
+      "berufslehr",
+      "verschlimmer",
+      "losungsmittel",
+      "staub"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_034",
+    "explicit_citations": [
+      "Art. 839 ZGB",
+      "Art. 839 ZGB"
+    ],
+    "matched_citation_docs": 6,
+    "law_codes": {
+      "ZGB": 1.0
+    },
+    "top_legal_nouns": [
+      "dachdeckerarbeit",
+      "bauhandwerkerpfandrecht",
+      "dachdeck",
+      "ausmass",
+      "offert",
+      "mitt",
+      "baustell",
+      "ruckzug",
+      "einstell",
+      "leistungserbring",
+      "haft",
+      "rechn"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_035",
+    "explicit_citations": [
+      "Art. 263 ZPO",
+      "Art. 89 IPRG"
+    ],
+    "matched_citation_docs": 2,
+    "law_codes": {
+      "ZPO": 1.0,
+      "IPRG": 1.0,
+      "ZGB": 0.7
+    },
+    "top_legal_nouns": [
+      "erbverzicht",
+      "halbgeschwist",
+      "hauptklag",
+      "dahinfall",
+      "hauptverfahr",
+      "zwei",
+      "streit",
+      "hauptsach",
+      "rechtsordn",
+      "sicherungsmassnahm",
+      "vollmacht",
+      "tragweit"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_036",
+    "explicit_citations": [
+      "Art. 255 Abs. 1 StPO",
+      "Art. 197 Abs. 1 StPO",
+      "Art. 101 Abs. 1 StPO"
+    ],
+    "matched_citation_docs": 8,
+    "law_codes": {
+      "StPO": 1.0
+    },
+    "top_legal_nouns": [
+      "halskett",
+      "polizeibeamt",
+      "laderamp",
+      "profilerstell",
+      "modu",
+      "jugendricht",
+      "verhaltnismassigkeitsprinzip",
+      "jugendanwalt",
+      "ubergriff",
+      "ahnlich",
+      "tatort",
+      "einem"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_037",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {
+      "MSchG": 1.0,
+      "UWG": 1.0
+    },
+    "top_legal_nouns": [
+      "tatigkeitsbegin",
+      "logo",
+      "beweis",
+      "fahrrad",
+      "domai",
+      "gunst",
+      "wettbewerb",
+      "zulassig",
+      "markenschutzgesetz",
+      "zeich",
+      "werb",
+      "inhaberi"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_038",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "reparaturkost",
+      "auslandsaufenthalt",
+      "fernbleiben",
+      "kausalitat",
+      "arztkost",
+      "haftet",
+      "beschimpf",
+      "arztzeugni",
+      "erwerbsausfall",
+      "zivilverfahr",
+      "anruf",
+      "erstatt"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_039",
+    "explicit_citations": [],
+    "matched_citation_docs": 0,
+    "law_codes": {},
+    "top_legal_nouns": [
+      "zusammenarbeitsvertrag",
+      "zwei",
+      "beweislast",
+      "saldo",
+      "rechtsverhaltni",
+      "irrtum",
+      "buchhalt",
+      "hafe",
+      "trenn",
+      "tausch",
+      "honorar",
+      "uberweis"
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "test_040",
+    "explicit_citations": [
+      "Art. 176 ZGB"
+    ],
+    "matched_citation_docs": 3,
+    "law_codes": {
+      "ZGB": 1.0
+    },
+    "top_legal_nouns": [
+      "eheschutzverfahr",
+      "erbverzicht",
+      "schweizeri",
+      "arztzeugniss",
+      "ehemann",
+      "gutertrenn",
+      "erbvertrag",
+      "luzer",
+      "ehefrau",
+      "eheman",
+      "abweis",
+      "umgeh"
+    ]
+  }
+]

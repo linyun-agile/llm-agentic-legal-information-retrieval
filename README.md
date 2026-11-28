@@ -35,6 +35,27 @@ Kaggle 比赛 [LLM Agentic Legal Information Retrieval](https://www.kaggle.com/c
 
 ---
 
+## V0.6：德语 BM25-Word+Char4 + 专有法律实体索引（`laws_de.csv`）
+
+在 V0.5 基础上，针对瑞士法律语料中的结构化专有实体建立独立索引并进行消融实验（[`baseline_bm25_de_entity_laws.py`](baseline_bm25_de_entity_laws.py)，抽取结果见 [`legal_entities_extracted.json`](legal_entities_extracted.json)）：
+- **`LawCodeEntityIndex`**：覆盖 `laws_de.csv` 中 1,064 个法典代码（`ZGB`、`OR`、`StPO`、`StGB`、`ZPO`、`SchKG`、`IPRG`、`IVG`、`UVG` 等）及德语法典全称/领域词映射，压制无关部门条例干扰。
+- **`CitationEntityIndex`**：精确解析 Query 中显式提及的法条引用（如 `Art. 221 Abs. 1 lit. b StPO`、`Art. 41 OR`、`Art. 839 ZGB`），并映射至对应条款与段落。
+
+### 消融实验结果（语料库：`laws_de.csv`）
+
+| 实验配置 | `val_de` 最佳 K | `val_de` Macro F1 | `val_de` LawOnly F1 | `val_de` LawOnly R@100 | `train` F1@5 (N=1,139) | Kaggle Public LB | Kaggle Private LB |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **A. Base BM25-Word+Char4 (V0.5)** | 3 | `0.0352` | `0.0424` | `0.1165` | `0.0319` | `0.02866` (K=5) | `0.05178` (K=5) |
+| **D2. Base + LegalTerm + LawCode** | 15 | `0.0389` | `0.0510` | `0.1411` | `0.0370` | — | — |
+| **D1. Base + LawCode（去 LegalTerm）** | 3 | `0.0443` | `0.0535` | `0.1437` | `0.0385` | — | — |
+| **E2. Base + LegalTerm + LawCode + Citation** | 10 | `0.0803` | `0.1056` | `0.1779` | `0.0578` | — | — |
+| **E1. Base + LawCode + Citation（去 LegalTerm）** | **3** | **`0.0955`** | **`0.1327`** | **`0.1946`** | **`0.0602`** | **`0.09223`** | **`0.09069`** |
+
+- **负发现**：单独的 `LegalTerm-BM25`（仅大写名词、无 Char 4-gram）会轻微稀释复合词匹配能力；去掉后 `E1` 在 `val_de`（`0.0955`）与 `train`（`0.0602`）上全面更优。
+- **线上突破**：零神经模型、仅取 `K=3`，Public LB 从 `0.02866` 跃升至 **`0.09223`**（Private **`0.09069`**），超越同期 `BGE-M3 + bge-reranker-v2-m3` 单库基线（Public `0.06177` / Private `0.08260`）。
+
+---
+
 ## V1 Baseline：BGE-M3 Dense + Sparse + Hybrid（`laws_de.csv`）
 
 在 Colab **NVIDIA L4 (23GB)** 上使用纯 `PyTorch + transformers` 离线兼容实现 [`baseline_bge_m3_laws.py`](baseline_bge_m3_laws.py)（及 [`colab_v1_bge_m3_laws.ipynb`](colab_v1_bge_m3_laws.ipynb)、[`run_on_colab.py`](run_on_colab.py)），对 `laws_de.csv` 全部 175,933 条德语法条（拼接 `citation | title + text`，`max_length=256`, `bf16`）一次编码生成 **Dense（1024 维）+ Sparse（BGE-M3 词权重转 SciPy CSR 矩阵）**，直接用原始英文 `val.csv` / `test.csv` 进行跨语言检索。
