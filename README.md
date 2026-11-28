@@ -49,7 +49,43 @@ Kaggle 比赛 [LLM Agentic Legal Information Retrieval](https://www.kaggle.com/c
 | **Hybrid Linear (0.65D + 0.35S)** | **20** | **`0.0438`** | **`0.0417 / 0.0650`** | **`0.0564`** | **`0.1054`** | **`0.03213`** | **`0.06068`** |
 
 - **Dense + Sparse 线性融合收益显著**：英文查德文时纯 Sparse 仅 `0.0087`，但与 Dense 线性融合后 `val.csv` Macro F1 从 `0.0286` 提升至 `0.0438`（+53%），Sparse 有效补全了题干中出现的专有名词与法条缩写。
-- **主要瓶颈**：将 ~1,500 字长案情直接压缩为单个 1024 维向量会稀释多维度法律争议点（LawOnly R@100 仅 `10.5%`），且 175,933 条法条中大量冷门行政条例会稀释核心法典排名；下一步方向为 **德语翻译 + Query 拆解 + Cross-Encoder Reranker（`bge-reranker-v2-m3`）+ 接入 `court_considerations.csv`**。
+- **主要瓶颈**：将 ~1,500 字长案情直接压缩为单个 1024 维向量会稀释多维度法律争议点（LawOnly R@100 仅 `10.5%`），且 175,933 条法条中大量冷门行政条例会稀释核心法典排名。
+
+---
+
+## V1.5：德语翻译 Query + BGE-M3 双语 Hybrid（`laws_de.csv`）
+
+复用 V1 缓存的 `laws_de.csv` BGE-M3 向量，使用 [`queries_de.csv`](queries_de.csv) 德语翻译版 Query 重新编码并检索（[`run_bge_m3_de_on_colab.py`](run_bge_m3_de_on_colab.py)），同时测试德语单语与 EN+DE 双语融合。
+
+### 实验结果（语料库：`laws_de.csv`）
+
+| 策略 | 最优 K | `val.csv` Overall Macro F1 | `val.csv` LawOnly F1 | `val.csv` LawOnly R@100 | Kaggle Public LB | Kaggle Private LB |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **DE Dense Only** | 15 | `0.0414` | `0.0591` | `0.1033` | — | — |
+| **DE Sparse Only** | 5 | `0.0839` | **`0.1208`** | `0.2036` | — | — |
+| **DE Hybrid Linear (0.65D+0.35S)** | 40 | `0.0771` | `0.0909` | `0.2673` | — | — |
+| **DE Hybrid Linear (0.50D+0.50S)** | 30 | `0.0779` | `0.0944` | `0.2470` | — | — |
+| **DE Hybrid RRF (0.6D+0.4S)** | 15 | `0.0532` | `0.0713` | `0.1610` | — | — |
+| **EN+DE Bilingual Hybrid** (`0.45D_de+0.35S_de+0.15D_en+0.05S_en`) | **30** | **`0.0890`** | `0.1078` | **`0.2673`** | **`0.06266`** | **`0.06614`** |
+
+- **即使 BGE-M3 原生支持 100+ 语言，翻译到目标语料同语种（德语）依然带来质变**：Dense 提升 +45%（`0.0286` → `0.0414`），Sparse（本质为 token ID 精确点积）暴涨 **近 10 倍**（`0.0087` → `0.0839`），双语融合使 `val.csv` Macro F1 翻倍（`0.0438` → `0.0890`），Kaggle Public LB 几乎翻倍（`0.03213` → `0.06266`）。
+
+---
+
+## V2：BGE-M3 粗排 Top-150 + `bge-reranker-v2-m3` Cross-Encoder 精排（`laws_de.csv`）
+
+在 Colab L4 上使用 V1.5 双语 Hybrid 召回每题 Top-150 候选法条，再用 **`BAAI/bge-reranker-v2-m3`** 对 `(query_de, law_text)` 做 Cross-Encoder 精排，对比纯重排、重排+粗排加权融合以及动态 Sigmoid 概率阈值截断（[`run_bge_m3_rerank_on_colab.py`](run_bge_m3_rerank_on_colab.py)）。
+
+### 实验结果（语料库：`laws_de.csv`）
+
+| 策略 | 参数 | `val.csv` Overall Macro F1 | `val.csv` LawOnly F1 | `val.csv` LawOnly R@20 / R@100 | Kaggle Public LB | Kaggle Private LB |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Reranker Only (`bge-reranker-v2-m3`)** | `K=15` | `0.0915` | `0.1172` | `0.1362 / 0.2460` | — | — |
+| **Dynamic Sigmoid Threshold** | `t=0.10` (`avg_K=21.2`) | `0.0793` | `0.0957` | — | — | — |
+| **Reranker + Retriever Blend (0.75 / 0.25)** | **`K=20`** | **`0.0955`** | **`0.1175`** | **`0.1598 / 0.2693`** | **`0.06177`** | **`0.08260`** |
+
+- **Cross-Encoder 精排显著提升 Private LB**：在仅查 `laws_de.csv` 的前提下，`val.csv` Macro F1 进一步升至 `0.0955`，Kaggle Private LB 从 `0.06614` 跃升至 **`0.08260`（+24.9%）**。
+- 下一步提分重点：**Query 拆解（将长案情拆成多个法律争议子查询）+ `train.csv` 领域微调 + 接入 248 万条 `court_considerations.csv` 判例库**。
 
 ## 核心总结
 
