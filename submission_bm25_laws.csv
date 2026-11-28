@@ -1,0 +1,41 @@
+query_id,predicted_citations
+test_001,Art. 197e Abs. 2 AVO;Art. 3 Abs. 1 221.434;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 3 632.324.27
+test_002,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 95 Abs. 2 PSMV
+test_003,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF
+test_004,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 13 414.205.1
+test_005,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 6 Abs. 2 ChKV
+test_006,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 7 Abs. 2 VSoTr
+test_007,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 11 Abs. 1 414.205.1;Art. 95 Abs. 2 PSMV
+test_008,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 7 Abs. 2 VSoTr;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV
+test_009,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 1 811.115.4
+test_010,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 3 632.324.27
+test_011,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 1 811.115.4
+test_012,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 7 Abs. 2 VSoTr
+test_013,Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 3 Abs. 1 221.434;Art. 2 830.22;Art. 43 Abs. 3 VNF
+test_014,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF
+test_015,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF
+test_016,Art. 197e Abs. 2 AVO;Art. 43 Abs. 3 VNF;Art. 43 Abs. 4 VNF;Art. 3 Abs. 1 221.434;Art. 2 830.22
+test_017,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 7 Abs. 2 VSoTr
+test_018,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 6 Abs. 2 ChKV
+test_019,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 2 830.22
+test_020,Art. 197e Abs. 2 AVO;Art. 3 Abs. 1 221.434;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 8 Abs. 1 BetmPV
+test_021,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 43 Abs. 4 VNF
+test_022,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 7 Abs. 2 VSoTr;Art. 95 Abs. 2 PSMV
+test_023,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 43 Abs. 4 VNF
+test_024,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 7 Abs. 2 VSoTr
+test_025,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 7 Abs. 2 VSoTr
+test_026,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF
+test_027,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 7 Abs. 2 VSoTr;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV
+test_028,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 7 Abs. 2 VSoTr
+test_029,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 3 632.324.27
+test_030,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 6 Abs. 2 ChKV
+test_031,Art. 43 Abs. 4 VNF;Art. 197e Abs. 2 AVO;Art. 43 Abs. 3 VNF;Art. 3 Abs. 1 221.434;Art. 1 811.115.4
+test_032,Art. 197e Abs. 2 AVO;Art. 3 Abs. 1 221.434;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 3 632.324.27
+test_033,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 43 Abs. 4 VNF;Art. 43 Abs. 3 VNF;Art. 6 Abs. 2 ChKV
+test_034,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 7 Abs. 2 VSoTr
+test_035,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 95 Abs. 2 PSMV;Art. 4 VUKBK
+test_036,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 95 Abs. 2 PSMV;Art. 6 Abs. 2 ChKV;Art. 7 Abs. 2 VSoTr
+test_037,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 1 811.115.4;Art. 13 414.205.1
+test_038,Art. 197e Abs. 2 AVO;Art. 3 Abs. 1 221.434;Art. 6 Abs. 2 ChKV;Art. 8 Abs. 1 BetmPV;Art. 28 Abs. 2 VFSD
+test_039,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 43 Abs. 4 VNF;Art. 3 632.324.27
+test_040,Art. 3 Abs. 1 221.434;Art. 197e Abs. 2 AVO;Art. 6 Abs. 2 ChKV;Art. 8 Abs. 1 BetmPV;Art. 43 Abs. 4 VNF

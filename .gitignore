@@ -1,0 +1,19 @@
+# Data & caches (large Kaggle competition files)
+data/
+cache_*/
+*.npy
+*.npz
+*.pt
+*.bin
+
+# Logs & temporary outputs
+kaggle_v1_bge_m3/output/
+*.log
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
