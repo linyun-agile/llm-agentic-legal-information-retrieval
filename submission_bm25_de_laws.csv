@@ -1,0 +1,41 @@
+query_id,predicted_citations
+test_001,Art. 261 Abs. 1 ZPO;Art. 77 Abs. 2 PatG;Art. 266 ZPO;Art. 10 IPRG;Art. 31 Abs. 2 ZISG
+test_002,Art. 63 Abs. 4 VRV;Art. 8 Abs. 4 VRV;Art. 72 Abs. 5 SVG;Art. 11 Abs. 3 SSV;Art. 47 Abs. 1 SVG
+test_003,Art. 11 Abs. 2 KKG;Art. 15 Abs. 4 KKG;Art. 1 Abs. 2 KKG;Art. 11 Abs. 1 KKG;Art. 26 Abs. 1 KKG
+test_004,Art. 188 Abs. 1 SchKG;Art. 166 Abs. 1 SchKG;Art. 279 Abs. 2 SchKG;Art. 160 Abs. 1 SchKG;Art. 88 Abs. 1 SchKG
+test_005,Art. 73 Abs. 1 GBV;Art. 107 Abs. 1 GBV;Art. 74 GBV;Art. 135 Abs. 1 SchKG;Art. 101 Abs. 2 GBV
+test_006,Art. 1 Abs. 1 PrHG;Art. 5 Abs. 2 PrHG;Art. 1 Abs. 2 PrHG;Art. 9 PrHG;Art. 5 Abs. 1 PrHG
+test_007,Art. 19 KLV;Art. 9 Abs. 1 BetmSV;Art. 8 810.211;Art. 13 Abs. 3 BetmSV;Art. 9 Abs. 1 810.212.41
+test_008,Art. 67 IPRG;Art. 71 Abs. 1 IPRG;Art. 66 IPRG;Art. 10 Abs. 1 BG-KKE;Art. 149b Abs. 3 IPRG
+test_009,Art. 175 IPRG;Art. 1 Abs. 1 IPRG;Art. 29 Abs. 1 IPRG;Art. 73 Abs. 1 IPRG;Art. 73 Abs. 2 IPRG
+test_010,Art. 139 Abs. 3 StGB;Art. 131 Abs. 3 MStG;Art. 49a Abs. 1 MStG;Art. 139 Abs. 1 StGB;Art. 39 Abs. 2 VStrR
+test_011,Art. 149b Abs. 3 IPRG;Art. 15 747.301;Art. 149b Abs. 1 IPRG;Art. 164a Abs. 1 IPRG;Art. 152 IPRG
+test_012,Art. 2 VGeK;Art. 880 OR;Art. 833 OR;Art. 5 Abs. 1bis VStG;Art. 84 Abs. 1 HRegV
+test_013,Art. 1a Abs. 1 AVEG;Art. 2 AVEG;Art. 8 Abs. 4 EntsG;Art. 6 Abs. 4 EntsG;Art. 360a Abs. 1 OR
+test_014,Art. 45 Abs. 1 UVG;Art. 45 Abs. 2 UVG;Art. 60 PV-METAS;Art. 45 Abs. 3 UVG;Art. 53 Abs. 2 UVV
+test_015,Art. 21 Abs. 1 BüG;Art. 21 Abs. 2 BüG;Art. 23 Abs. 1 FMedG;Art. 46 Abs. 1 AHVV;Art. 21 Abs. 3 BüG
+test_016,Art. 6 Abs. 3 LGBV;Art. 3 Abs. 3 StHG;Art. 6 Abs. 1 LGBV;Art. 41a Abs. 5 AVIV;Art. 6 Abs. 4 LGBV
+test_017,Art. 271a Abs. 1 OR;Art. 9 Abs. 1 VMWG;Art. 266n OR;Art. 269d Abs. 2 OR;Art. 269d Abs. 1 OR
+test_018,Art. 22 IRSG;Art. 35 Abs. 2 VwVG;Art. 32 Abs. 3 WPEV;Art. 39 VwVG;Art. 22 Abs. 4 AsylG
+test_019,Art. 288 Abs. 3 ZPO;Art. 65 Abs. 2 IPRG;Art. 9 Abs. 1 IPRG;Art. 292 Abs. 1 ZPO;Art. 472 Abs. 1 ZGB
+test_020,Art. 76 Abs. 2 GBV;Art. 837 Abs. 1 ZGB;Art. 34 Abs. 4 BGBB;Art. 839 Abs. 5 ZGB;Art. 837 Abs. 2 ZGB
+test_021,Art. 439 OR;Art. 33 Abs. 5 EDAV-DS;Art. 4 Abs. 1 412.101.220.31;Art. 90 Abs. 5 LGV;Art. 457 OR
+test_022,Art. 85 Abs. 1 IPRG;Art. 315b Abs. 1 ZGB;Art. 315a Abs. 1 ZGB;Art. 82f Abs. 1 VZAE;Art. 85 Abs. 2 IPRG
+test_023,Art. 91a Abs. 1 KKV;Art. 65a Abs. 1 HRegV;Art. 135 Abs. 1 HRegV;Art. 164 Abs. 2 IPRG;Art. 11 Abs. 1 VStV
+test_024,Art. 51 IPRG;Art. 271 ZPO;Art. 33 Abs. 2 DBG;Art. 3 Abs. 5 VKP;Art. 283 Abs. 2 ZPO
+test_025,Art. 124b Abs. 2 ZGB;Art. 209 Abs. 1 ZGB;Art. 251 ZGB;Art. 11 Abs. 1bis ELG;Art. 220 Abs. 1 ZGB
+test_026,Art. 286a Abs. 1 ZGB;Art. 61a Abs. 3 KVG;Art. 176 Abs. 1 ZGB;Art. 121 Abs. 2 ZGB;Art. 301a ZPO
+test_027,Art. 75b Abs. 2 BPV;Art. 16 Abs. 1 PHV;Art. 299 Abs. 2 ZPO;Art. 16 Abs. 4 PHV;Art. 298b Abs. 4 ZGB
+test_028,Art. 58 Abs. 1 OR;Art. 78c Abs. 2 FDV;Art. 78a FDV;Art. 712m Abs. 1 ZGB;Art. 712b Abs. 2 ZGB
+test_029,Art. 449 Abs. 1 ZGB;Art. 6 Abs. 3 211.111.1;Art. 314b Abs. 1 ZGB;Art. 8 Abs. 2 211.111.1;Art. 449c Abs. 1 ZGB
+test_030,Art. 13 Abs. 1 ÜLG;Art. 11a Abs. 1 ELG;Art. 4 Abs. 1 VPVKEU;Art. 176 Abs. 1 ZGB;Art. 121 Abs. 2 ZGB
+test_031,Art. 5 Abs. 2 EOV;Art. 36abis Abs. 5 PVO-ETH;Art. 21bis Abs. 3 IVV;Art. 16b Abs. 3 EOG;Art. 41a Abs. 5 AVIV
+test_032,Art. 27 Abs. 1 MStV;Art. 225 Abs. 5 StPO;Art. 238 Abs. 1 StPO;Art. 226 Abs. 4 StPO;Art. 225 Abs. 1 StPO
+test_033,Art. 77 Abs. 3 UVG;Art. 77 Abs. 1 UVG;Art. 126 Abs. 2 UVV;Art. 53 Abs. 3 UVV;Art. 31 Abs. 2 MVV
+test_034,Art. 839 Abs. 5 ZGB;Art. 839 Abs. 1 ZGB;Art. 839 Abs. 4 ZGB;Art. 76 Abs. 2 GBV;Art. 110 Abs. 3 GBV
+test_035,Art. 2 Abs. 2 TEVG;Art. 153 IPRG;Art. 11 Abs. 1 TEVG;Art. 87 Abs. 2 IPRG;Art. 16 SRVG
+test_036,Art. 21 Abs. 1 JStG;Art. 12c Abs. 2 VDZV;Art. 23 Abs. 1 VStrR;Art. 2 Abs. 1 311.039.1;Art. 5 Abs. 4 GlG
+test_037,Art. 45 Abs. 1 VID;Art. 157 Abs. 2 IPRG;Art. 58 VID;Art. 17 Abs. 1 VID;Art. 26a Abs. 1 UWG
+test_038,Art. 117 Abs. 3 MStP;Art. 101 Abs. 1 EpV;Art. 53 Abs. 1 MStG;Art. 73 Abs. 1 StGB;Art. 13 Abs. 2 KR-PatGer
+test_039,Art. 1 Abs. 1 367.1;Art. 14 Abs. 2 FINIG;Art. 22 Abs. 3 367.1;Art. 1 Abs. 4 ZentG;Art. 12 Abs. 3 LROV-FINMA
+test_040,Art. 42 Abs. 2 AIG;Art. 287 Abs. 2 ZGB;Art. 176 Abs. 1 ZGB;Art. 105 ZGB;Art. 4 ZV-EJPD
