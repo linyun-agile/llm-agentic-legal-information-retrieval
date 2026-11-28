@@ -1,8 +1,14 @@
-# LLM Agentic Legal Information Retrieval — Pure BM25 Baseline
+# LLM Agentic Legal Information Retrieval
 
-Kaggle 比赛 [LLM Agentic Legal Information Retrieval](https://www.kaggle.com/competitions/llm-agentic-legal-information-retrieval) 的纯 BM25 + 传统分词对标基线（不依赖 BGE 等神经向量模型，纯 Python + NumPy 倒排索引实现 Okapi BM25，$k_1=1.5, b=0.75$）。
+Kaggle 比赛 [LLM Agentic Legal Information Retrieval](https://www.kaggle.com/competitions/llm-agentic-legal-information-retrieval) 的实验与方案仓库。
 
-## 实验结果（语料库：`laws_de.csv`，175,933 条德语法条）
+---
+
+## V0 Baseline：纯 BM25 + 传统分词（`laws_de.csv`）
+
+不依赖 BGE 等神经向量模型，纯 Python + NumPy 倒排索引实现 Okapi BM25（$k_1=1.5, b=0.75$），作为后续语义检索与 Agentic RAG 方案的对标下界。
+
+### 实验结果（语料库：`laws_de.csv`，175,933 条德语法条）
 
 | 分词方法 | `val.csv` (英→德) Macro F1 | `val.csv` R@100 | `train.csv` (德→德) Macro F1 (K=5) | `train.csv` LawOnly F1 | `train.csv` Overall R@100 | `train.csv` LawOnly R@100 | Kaggle Public LB |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
