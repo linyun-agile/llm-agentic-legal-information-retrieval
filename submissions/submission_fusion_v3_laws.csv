@@ -1,0 +1,41 @@
+query_id,predicted_citations
+test_001,Art. 65 URG;Art. 261 Abs. 1 ZPO;Art. 21 Abs. 2 URG;Art. 39a Abs. 3 URG
+test_002,Art. 83 Abs. 1 SVG;Art. 59 Abs. 1 SVG;Art. 83 Abs. 2 SVG;Art. 59 Abs. 4 SVG
+test_003,Art. 267a Abs. 1 OR;Art. 267a Abs. 2 OR;Art. 11 Abs. 2 KKG;Art. 11 Abs. 1 KKG
+test_004,Art. 166 Abs. 2 SchKG;Art. 166 Abs. 1 SchKG;Art. 188 Abs. 1 SchKG;Art. 71 Abs. 1 SchKG
+test_005,Art. 74 GBV;Art. 793 Abs. 1 ZGB;Art. 818 Abs. 1 ZGB;Art. 828 Abs. 1 ZGB
+test_006,Art. 5 Abs. 1 PrHG;Art. 4 Abs. 1 PrHG;Art. 5 Abs. 2 PrHG;Art. 4 Abs. 2 PrHG
+test_007,Art. 11a Abs. 2 KLV;Art. 25 Abs. 2 KVG;Art. 3c Abs. 3 KLV;Art. 25 Abs. 4 956.121
+test_008,Art. 71 Abs. 1 IPRG;Art. 67 IPRG;Art. 85 Abs. 1 IPRG;Art. 66 IPRG
+test_009,Art. 175 IPRG;Art. 96 Abs. 1 IPRG;Art. 27 Abs. 1 IPRG;Art. 1 Abs. 1 IPRG
+test_010,Art. 398 Abs. 1 StPO;Art. 398 Abs. 3 StPO;Art. 398 Abs. 4 StPO;Art. 398 Abs. 5 StPO
+test_011,Art. 39 Abs. 1 OR;Art. 38 Abs. 1 OR;Art. 39 Abs. 3 OR;Art. 149b Abs. 3 IPRG
+test_012,Art. 400 Abs. 1 OR;Art. 400 Abs. 2 OR;Art. 833 OR;Art. 117 Abs. 3 OR
+test_013,Art. 20 Abs. 1 AVG;Art. 48a Abs. 1 AVV;Art. 360a Abs. 1 OR;Art. 48b Abs. 1 AVV
+test_014,Art. 6 Abs. 2 UVG;Art. 6 Abs. 1 UVG;Art. 4 ATSG;Art. 6 Abs. 3 UVG
+test_015,Art. 217 Abs. 2 ZGB;Art. 204 Abs. 2 ZGB;Art. 236 Abs. 2 ZGB;Art. 277 Abs. 1 ZPO
+test_016,Art. 41a Abs. 5 AVIV;Art. 24 Abs. 1 AVIG;Art. 24 Abs. 4 AVIG;Art. 6 Abs. 1 EOV
+test_017,Art. 271a Abs. 1 OR;Art. 269d Abs. 2 OR;Art. 269d Abs. 1 OR;Art. 270a Abs. 1 OR
+test_018,Art. 22 IRSG;Art. 20 Abs. 3 BG-RVUS;Art. 167a Abs. 1 ZPO;Art. 80dbis Abs. 1 IRSG
+test_019,Art. 276 Abs. 3 ZPO;Art. 276 Abs. 2 ZPO;Art. 65 Abs. 1 IPRG;Art. 445 Abs. 1 ZGB
+test_020,Art. 837 Abs. 2 ZGB;Art. 3 Abs. 3 BauAV;Art. 839 Abs. 4 ZGB;Art. 839 Abs. 5 ZGB
+test_021,Art. 398 Abs. 3 OR;Art. 399 Abs. 2 OR;Art. 398 Abs. 1 OR;Art. 398 Abs. 2 OR
+test_022,Art. 46 IPRG;Art. 10 IPRG;Art. 85 Abs. 1 IPRG;Art. 85 Abs. 2 IPRG
+test_023,Art. 52 Abs. 1 AHVG;Art. 52 Abs. 4 AHVG;Art. 52 Abs. 2 AHVG;Art. 52 Abs. 3 AHVG
+test_024,Art. 283 Abs. 2 ZPO;Art. 277 Abs. 1 ZPO;Art. 138 Abs. 2 MStP;Art. 82 Abs. 4 StPO
+test_025,Art. 124b Abs. 2 ZGB;Art. 58 Abs. 1 IPRG;Art. 51 IPRG;Art. 64 Abs. 2 IPRG
+test_026,Art. 282 Abs. 2 ZPO;Art. 8 FamZG;Art. 34 Abs. 3 PartG;Art. 176 Abs. 1 ZGB
+test_027,Art. 298b Abs. 3ter ZGB;Art. 298 Abs. 2ter ZGB;Art. 298b Abs. 3bis ZGB;Art. 298 Abs. 2bis ZGB
+test_028,Art. 58 Abs. 1 OR;Art. 285 Abs. 2 OR;Art. 58 Abs. 2 OR;Art. 17 Abs. 3 ZertES
+test_029,Art. 390 Abs. 1 ZGB;Art. 5 Abs. 1 VBVV;Art. 395 Abs. 1 ZGB;Art. 416 Abs. 1 ZGB
+test_030,Art. 13 Abs. 1 ÜLG;Art. 11a Abs. 1 ELG;Art. 3 Abs. 5 VKP;Art. 33 Abs. 2 DBG
+test_031,Art. 125 Abs. 1 ZGB;Art. 125 Abs. 2 ZGB;Art. 125 Abs. 3 ZGB;Art. 6 Abs. 3 ÜLV
+test_032,Art. 238 Abs. 1 StPO;Art. 228 Abs. 1 StPO;Art. 225 Abs. 5 StPO;Art. 224 Abs. 2 StPO
+test_033,Art. 9 Abs. 1 UVG;Art. 77 Abs. 3 UVG;Art. 9 Abs. 2 UVG;Art. 77 Abs. 1 UVG
+test_034,Art. 839 Abs. 1 ZGB;Art. 839 Abs. 5 ZGB;Art. 839 Abs. 6 ZGB;Art. 839 Abs. 2 ZGB
+test_035,Art. 89 IPRG;Art. 263 ZPO;Art. 153 IPRG;Art. 9 Abs. 1 IPRG
+test_036,Art. 255 Abs. 1 StPO;Art. 101 Abs. 1 StPO;Art. 197 Abs. 1 StPO;Art. 255 Abs. 2 StPO
+test_037,Art. 45 Abs. 1 MSchG;Art. 45 Abs. 1 VID;Art. 55 VID;Art. 46 Abs. 1 MSchG
+test_038,Art. 179septies StGB;Art. 117 Abs. 3 MStP;Art. 454 Abs. 1 ZGB;Art. 128a OR
+test_039,Art. 16 Abs. 2 ZeugSV;Art. 2abis Abs. 2 MIV;Art. 6a VGKE;Art. 357b Abs. 1 OR
+test_040,Art. 176 Abs. 1 ZGB;Art. 176 Abs. 2 ZGB;Art. 176 Abs. 3 ZGB;Art. 105 ZGB

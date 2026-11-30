@@ -1,13 +1,19 @@
-# Data & caches (large Kaggle competition files)
+# Data & large local artifacts (Kaggle competition files, graph indexes, caches)
 data/
+artifacts/
 cache_*/
 *.npy
 *.npz
 *.pt
 *.bin
+*.pkl
+*.csv.gz
+*.json.gz
+*.tar.gz
+*.zip
 
 # Logs & temporary outputs
-kaggle_v1_bge_m3/output/
+notebooks/legacy/kaggle_v1_bge_m3/output/
 *.log
 
 # Python & OS
